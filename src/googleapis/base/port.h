@@ -1062,7 +1062,7 @@ inline int fpclassify_float(float x) {
 //
 // This define takes care of the denormalized float; the casting to
 // double make it a normal number
-#define fpclassify(x) ((sizeof(x) == sizeof(float)) ? fpclassify_float(x) : fpclassify_double(x))
+// #define fpclassify(x) ((sizeof(x) == sizeof(float)) ? fpclassify_float(x) : fpclassify_double(x))
 
 #define isnan _isnan
 
