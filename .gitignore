@@ -16,3 +16,8 @@ local.cmake
 build/
 .vscode/
 .idea/
+openssl
+json
+curl
+glog
+gflags
